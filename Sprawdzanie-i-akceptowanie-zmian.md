@@ -23,3 +23,24 @@ W danym tygodniu lub sprincie, jedna osoba jest wyznaczona na testera. Do obowi�
 
 # Zasady pisania kodu
 
+Zgodnie z https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/identifier-names
+
+- PascalCase dla klas i metod tych klas, camelCase dla argumentów i zmiennych; _nazwa dla prywatnych.
+- Interfejs zawsze zaczyna się od I, atrybut kończy się na Attribute
+- nazwy muszą być zgodne z tym, czym dany obiekt jest lub co robi; lepsza dłuższa lecz opisowa nazwa niż zbyt krótka, ale lepsza krótka niż zbyt długa.
+- nie używamy skrótów w nazwach
+- komentarze mile widziane
+
+Przykład:
+```c#
+public class MojaKlasa {
+    public void MojaMetoda(int argumentFunkcji){
+        string zmiennaJakas = "";
+}
+    private void _PrywatnaMetoda(string argumentPewien){
+        int zmiennaLokalna = 0;
+}
+
+}
+
+```
