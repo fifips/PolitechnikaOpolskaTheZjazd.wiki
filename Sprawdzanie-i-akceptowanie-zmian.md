@@ -9,13 +9,15 @@ Poprawa źle wykonanego zadania powinna zostać zrobiona na nowym issue.
 
 # Pull Requests
 
-Pracujemy na branchach, zakończoną pracę wystawiamy do review w formie Pull Request. Przypisujemy reviewera z zespołu.
+Pracujemy na branchach, branche nazywajmy wg wzoru "{imię}/{nr issue}{treść issue}" - np. agata/#6_stworzenie_szkieletu_kampusu
+Zakończoną pracę wystawiamy do review w formie Pull Request. Przypisujemy dowolnego reviewera z zespołu.
 Każdy pull request musi zawierać odnośnik do issue które zamyka w formie "Closes #..."
 
 # Review & Merge
 
 Za proces review i merge odpowiedzialny jest reviewer, jeśli zmiana zostaje zaakceptowana to reviewer może od razu zmerdżować zmianę do main.
-Reviewer powinien odpaliś zmianę lokalnie i potwierdzić, że zadanie zostało wykonane zgodnie z oczekiwaniami.
+Reviewer powinien odpalic zmianę lokalnie i potwierdzić, że zadanie zostało wykonane zgodnie z oczekiwaniami.
+Reviewer powinien też sprawdzić czy kod zgadza się z naszymi zasadami pisania kodu (poniżej).
 
 # Testowanie regresji
 
